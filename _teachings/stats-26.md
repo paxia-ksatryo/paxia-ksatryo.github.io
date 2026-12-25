@@ -2,7 +2,8 @@
 layout: course
 title: Statistics II - Statistical Modelling and Causal Inference with R
 instructor: Maria Uttenthal
-role: Paxia Ksatryo (Teaching Assistant)
+role: Paxia Ksatryo # shown as "Teaching Assistant" on the course page
+description: "Role: Teaching Assistant - 2x 120-min weekly R labs"
 year: 2026
 term: Spring
 location: Hertie School, Friedrichstr. 180, 10117 Berlin
@@ -10,6 +11,13 @@ lab-time: Wednesdays, 12:00-14:00 and 18:00-20:00
 lab-office-hours: Wednesdays 16:00-17:00, by appointment only.
 course_id: stats-26
 ---
+
+<!-- Shows the TA fields from the front matter (the theme's course layout only displays instructor/term/location/time) -->
+<div class="course-info">
+  <p><strong>Teaching Assistant:</strong> {{ page.role }}</p>
+  <p><strong>Labs:</strong> {{ page["lab-time"] }}</p>
+  <p><strong>Office hours:</strong> {{ page["lab-office-hours"] }}</p>
+</div>
 
 ## Course Overview
 
