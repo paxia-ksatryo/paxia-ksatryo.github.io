@@ -1,0 +1,88 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * Site customizations (Paxia).
+ * This file shadows al_folio_core's assets/css/main.scss (v1.0.11): everything
+ * above this block is the gem's original. Keep custom rules below.
+ ******************************************************************************/
+
+// Link color (light mode / dark mode). Change these two hex values to recolor links.
+:root {
+  --global-theme-color: #c2500c;
+  --global-hover-color: #c2500c;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #ff9f45;
+  --global-hover-color: #ff9f45;
+}
+
+// Smaller social icons at the bottom of the homepage (theme default: 4rem).
+.social .contact-icons {
+  font-size: 2rem;
+
+  a img {
+    width: 1.6rem;
+    height: 1.6rem;
+    margin-bottom: 0.5rem;
+  }
+
+  a svg {
+    width: 1.75rem;
+    height: 2rem;
+    margin-bottom: 0.25rem;
+  }
+}
+
+// Bold surname: with `title: blank` the theme wraps the FIRST name in a bold span
+// and leaves the surname as plain text, so flip the weights.
+.post-title,
+.navbar-brand.title {
+  font-weight: 700 !important;
+
+  .font-weight-bold {
+    font-weight: 300 !important;
+  }
+}
+
+// Favicon at the top left of the menu (shown on every page, not a link).
+#navbar > .container::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-right: 0.5rem;
+  background: url("{{ '/assets/img/pk-favicon-persimmon/favicon.svg' | relative_url }}") center / contain no-repeat;
+  image-rendering: pixelated;
+}
