@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://paxia-ksatryo.github.io/sitemap.xml
