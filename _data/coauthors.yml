@@ -15,3 +15,11 @@
 "gohdes":
   - firstname: ["Anita", "A.", "Anita R.", "A. R."]
     url: https://www.anitagohdes.net/
+
+"stockmann":
+  - firstname: ["Daniela", "D.", "Danie"]
+    url: https://danielstockmann.com/
+
+"schlosser":
+  - firstname: ["Sophia", "S."]
+    url: https://www.ipz.uzh.ch/de/ueber-uns/personen/mitarbeitende/sschlos.html

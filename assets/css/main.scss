@@ -48,6 +48,20 @@ html[data-theme="dark"] {
   --global-hover-color: #ff9f45;
 }
 
+// Link hover: turn purple (the dark purple of the persimmon favicon) instead of underlining.
+// Dark mode uses a lighter purple so it stays readable on the dark background.
+:root {
+  --link-hover-color: #501345;
+}
+html[data-theme="dark"] {
+  --link-hover-color: #c58fbd;
+}
+a:hover,
+table.table a:hover {
+  color: var(--link-hover-color);
+  text-decoration: none;
+}
+
 // Smaller social icons at the bottom of the homepage (theme default: 4rem).
 .social .contact-icons {
   font-size: 2rem;
