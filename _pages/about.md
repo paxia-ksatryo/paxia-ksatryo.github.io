@@ -2,18 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: #<a href='https://en.pronouns.page/no-pronouns'>(--/they)</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>RTG DYNAMICS (Hertie School and Humboldt Universität zu Berlin)</p>
+    <p>Luisenstraße 56</p>
+    <p>10117 Berlin, Germany</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # publications + working papers are rendered as anchored sections in the body below
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -27,8 +27,23 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Greetings! I'm a Doctoral candidate at the [Research Training Group DYNAMICS](https://www.sowi.hu-berlin.de/en/dynamics), jointly organized by the [Hertie School](https://www.hertie-school.org/) and the [Humboldt-Universität zu Berlin](https://www.hu-berlin.de/en). I am also affiliated to the [Centre for International Security](https://www.hertie-school.org/en/international-security/) at the Hertie School. My research examines the recruitment of entertainers into politics for elite survival. I focus on the institutionalization of entertainers because the media we consume is an overlooked but key pathway to political influence. To answer these questions, I mainly apply computational methods and build multi-stage pipelines using audiovisual data. I am informed by the literature on authoritarian practices, and study them in democratic and non-democratic contexts.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Before starting my PhD, I earned my MPP at the Hertie School and completed my BA at Sciences Po Paris, Campus du Havre. I use no pronouns (just my name) and they/them. If you need some pointers on how to address me, 
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+You can find me online on [LinkedIn](https://www.linkedin.com/in/paxiaksatryo/) and [Email](mailto:ksatryo@hertie-school.org). I'm glad you're here; if you want to chat, please feel free to reach out! 
+
+<!-- Anchored sections: linked from the navbar via _pages/publications.md and _pages/working_papers.md -->
+
+## publications {#publications}
+
+<div class="publications">
+{% bibliography --group_by none %}
+</div>
+
+## working papers {#working-papers}
+
+<!-- Entries live in _bibliography/working_papers.bib; co-author links come from _data/coauthors.yml -->
+<div class="publications">
+{% bibliography --file working_papers --group_by none %}
+</div>

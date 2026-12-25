@@ -32,3 +32,9 @@
 "planck":
   - firstname: ["Max"]
     url: https://en.wikipedia.org/wiki/Max_Planck
+
+# Co-author links for publications and working papers.
+# Key = co-author's last name in lowercase; firstname = every spelling used in the .bib files.
+# "lastname":
+#   - firstname: ["Firstname", "F."]
+#     url: https://example.org
