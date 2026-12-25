@@ -86,3 +86,17 @@ html[data-theme="dark"] {
   background: url("{{ '/assets/img/pk-favicon-persimmon/favicon.svg' | relative_url }}") center / contain no-repeat;
   image-rendering: pixelated;
 }
+
+// Address block under the profile photo (profile.more_info in _pages/about.md): 2pt smaller.
+.profile .more-info {
+  font-size: calc(1em - 2pt);
+}
+
+// Social icons moved under the address block (see the script at the end of _pages/about.md).
+.profile .social {
+  margin-top: 0.5rem;
+
+  .contact-icons {
+    font-size: 1.5rem;
+  }
+}

@@ -3,7 +3,7 @@ layout: page
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 5
+nav_order: 6
 cv_pdf: /assets/pdf/cv-jul26.pdf # swap this path when you upload a new CV
 ---
 

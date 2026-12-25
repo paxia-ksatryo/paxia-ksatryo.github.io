@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: #<a href='https://en.pronouns.page/no-pronouns'>(--/they)</a>. Address. Contacts. Motto. Etc.
+subtitle: #<a href='https://en.pronouns.page/no-pronouns'>(--/they)</a>.
 
 profile:
   align: right
@@ -47,3 +47,17 @@ You can find me online on [LinkedIn](https://www.linkedin.com/in/paxiaksatryo/) 
 <div class="publications">
 {% bibliography --file working_papers --group_by none %}
 </div>
+
+<!-- Moves the social icons from the bottom of the page to just under the address (profile.more_info).
+     Without JavaScript they simply stay at the bottom. Styling: "Social icons moved" in assets/css/main.scss -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var icons = document.querySelector(".social .contact-icons");
+    var info = document.querySelector(".profile .more-info");
+    if (!icons || !info) return;
+    var box = document.createElement("div");
+    box.className = "social";
+    box.appendChild(icons);
+    info.insertAdjacentElement("afterend", box);
+  });
+</script>
